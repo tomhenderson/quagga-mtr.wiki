@@ -6,6 +6,12 @@ This project is developing support for [[OSPFv2 Multi-Topology Routing|http://to
 
 There are no file releases but we will try to keep the trunk in a working state.  The goal is to create a patch or patches that will be merged upstream with quagga.  This project is to allow people to collaborate and test this patch while it is under development.
 
+# Repository structure
+
+The master branch is cloned from quagga upstream (code.quagga.git/quagga.git).  The MTR code is in the `mtr` branch.  The MTR code is branched from the `quagga_0_99_17_release` tag changeset.  
+
+To access the MTR code, you must clone this repository, and then checkout the MTR branch, such as `git checkout mtr`
+
 # Contributing
 
 Please mark issues in our Issues tracker on this site.  There is presently no mailing list for this project, so please use quagga-dev or contact (thomas.r.henderson@boeing.com).
