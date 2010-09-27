@@ -10,7 +10,9 @@ There are no file releases but we will try to keep the trunk in a working state.
 
 The master branch is cloned from quagga upstream (code.quagga.git/quagga.git).  The MTR code is in the `mtr` branch.  The MTR code is branched from the `quagga_0_99_17_release` tag changeset.  
 
-To access the MTR code, you must clone this repository, and then checkout the MTR branch, such as `git checkout mtr`
+To access the MTR code, you must clone this repository, and then checkout the MTR branch, such as `
+    git clone git@github.com:tomhenderson/quagga-mtr.git
+    git checkout mtr
 
 # Contributing
 
