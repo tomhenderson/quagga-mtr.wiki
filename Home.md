@@ -2,9 +2,9 @@ Welcome to the quagga-mtr wiki!
 
 # Overview
 
-This project is developing support for [[OSPFv2 Multi-Topology Routing|http://tools.ietf.org/html/rfc4915]] for the [[quagga routing suite|http://www.quagga.net]].
+This project was developing support for [[OSPFv2 Multi-Topology Routing|http://tools.ietf.org/html/rfc4915]] for the [[quagga routing suite|http://www.quagga.net]].
 
-There are no file releases but we will try to keep the trunk in a working state.  The goal is to create a patch or patches that will be merged upstream with quagga.  This project is to allow people to collaborate and test this patch while it is under development.
+This project has been dormant for about 5 years.  To my knowledge, OSPF MTR has not been incorporated into quagga as of early 2016.  quagga itself has evolved quite a bit since that time, so some porting effort is likely required to use this code.
 
 # Repository structure
 
@@ -16,9 +16,9 @@ To access the MTR code, you must clone this repository, and then checkout the MT
 
 # Contributing
 
-Please mark issues in our Issues tracker on this site.  There is presently no mailing list for this project, so please use quagga-dev or contact (thomas.r.henderson@boeing.com).
+Please mark issues in our Issues tracker on this site.  There is presently no mailing list for this project, so please use quagga-dev or contact (tomh@tomh.org).
 
-My next priority is to redo the zebra support to avoid using VRFs.  I do not have any immediate plans to add support for type 3/5/7 LSAs (see below scope section), so patches would be welcome there.
+My next priority was to redo the zebra support to avoid using VRFs, but I never found the time.  I do not have any immediate plans to add support for type 3/5/7 LSAs (see below scope section), so patches would be welcome there.
 
 #  Scope
 
